@@ -58,7 +58,7 @@ return {
 * **`lspconfig.lua_ls.setup { ... }`:** This sets up the `lua-language-server` (aliased as `lua_ls` in `lspconfig`).
 * **`settings = { Lua = { ... } }`:** These are the specific settings passed to `lua-language-server`.
 
-  * **`runtime = { version = 'LuaJIT' }`:** Specifies the Lua runtime version. If your `ura` environment uses LuaJIT (which is common for tiling window managers), set this to `'LuaJIT'`. Otherwise, adjust it to your Lua version (e.g., `'5.1'`, `'5.3'`, etc.).
+  * **`runtime = { version = 'LuaJIT' }`:** Specifies the Lua runtime version.
   * **`workspace = { library = library }`:** This tells the language server to consider the paths defined in our `library` table when resolving symbols and providing completion.
   * **`telemetry = { enable = false }`:** Disables telemetry, which is often preferred for privacy or to reduce network traffic.
   * **`diagnostics = { globals = { "vim", "ura" } }`:** This is another vital part. It declares `vim` and `ura` as global variables. Without this, `lua-language-server` might report "undeclared global" warnings for `vim.*` and `ura.*` calls in your configuration files, even if completion works.
