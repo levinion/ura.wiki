@@ -6,5 +6,5 @@
 ## 中文
 
 *   [Lua LSP 代码补全](./Lua-LSP-代码补全)
-*   [Waybar](./Waybar集成)
+*   [Waybar](./Waybar-中文)
 
