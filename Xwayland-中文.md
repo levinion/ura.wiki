@@ -1,4 +1,4 @@
-Ura 不支持 Xwayland，或者更准确地说，不内建对 Xwayland 的支持。因为 Xwayland 需要额外处理一种表面，这无疑会增加合成器的维护难度。一个非常受欢迎的合成器，Niri，也出于同样理由选择不实现 Xwayland，见：[why-doesnt-niri-integrate-xwayland-like-other-compositors](https://github.com/YaLTeR/niri/wiki/FAQ#why-doesnt-niri-integrate-xwayland-like-other-compositors)
+Ura 不支持 Xwayland，或者更准确地说，不内建对 Xwayland 的支持。因为在内部支持 Xwayland 意味着需要额外处理一种表面，这无疑会增加合成器的维护难度。一个非常受欢迎的合成器，Niri，也出于同样理由选择不实现 Xwayland，见：[why-doesnt-niri-integrate-xwayland-like-other-compositors](https://github.com/YaLTeR/niri/wiki/FAQ#why-doesnt-niri-integrate-xwayland-like-other-compositors)
 
 但是，可以通过另外的方式来使用 Xwayland。其中最推荐的方式是使用 [xwayalnd-satellite](https://github.com/Supreeeme/xwayland-satellite)。
 
