@@ -57,3 +57,9 @@ uracil -c "PowerOff()"
 ```shell
 joystickwake --command 'uracil -c "ura.api.notify_idle_activity()"'
 ```
+
+它可以通过`AUR`获取：
+
+```shell
+paru -S joystickwake
+```
