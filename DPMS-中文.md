@@ -23,10 +23,25 @@ uracil -c "local index = ura.output.get_current().index ura.output.set_dpms(inde
 
 当触发鼠标或键盘事件后，显示器会再次唤醒。
 
-结合[swayidle](https://github.com/swaywm/swayidle) 使用可以让显示器在闲置一段时间后熄屏：
+结合 [swayidle](https://github.com/swaywm/swayidle) 使用可以让显示器在闲置一段时间后熄屏：
 
 ```shell
 swayidle -w timeout 300 "wlopm --off DP-5"
 # 或
 swayidle -w timeout 300 'uracil -c "local index = ura.output.get_current().index ura.output.set_dpms(index, false)"'
+```
+
+嫌`uracil`命令太长？没有问题。你可以在 Ura 的配置文件中定义一个全局函数，如：
+
+```lua
+function PowerOff()
+  local index = ura.output.get_current().index
+  ura.output.set_dpms(index, false)
+end
+```
+
+然后再使用 `uracil` 调用它：
+
+```shell
+uracil -c "PowerOff()"
 ```
