@@ -1,6 +1,6 @@
 DPMS，全称VESA Display Power Management Signaling，即 VESA 显示器电源管理信号，是由 VESA 联盟制定的一项显示器电源管理标准。DPMS在桌面环境中十分常用，如闲置一段时间后熄屏就是 DPMS 的功劳。
 
-Ura 在其内部有对 DPMS 的支持。当接受到输入设备信号（包括鼠标、键盘事件）后，会遍历并唤醒由DPMS关闭的显示器。
+Ura 在其内部有对 DPMS 的支持。当接收到输入设备信号（包括鼠标、键盘事件）后，会遍历并唤醒由DPMS关闭的显示器。
 
 Ura 实现了 [wlr-output-power-management-unstable-v1](https://wayland.app/protocols/wlr-output-power-management-unstable-v1) 协议，从而允许实现了该协议的客户端设置显示器的 DPMS 模式。当前实现了该协议的客户端有 [wlopm](https://sr.ht/~leon_plickat/wlopm/)。因此你可以用以下命令来让显示器进入待机模式：
 
